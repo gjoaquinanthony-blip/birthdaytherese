@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Therese Clementine's 1st Birthday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="balloons"></div>
+
+  <header>
+    <h1>Therese Clementine's 1st Birthday!</h1>
+    <p>📅 November 08, 2025 | 🕐 1-3 PM</p>
+    <p>📍 M. Concepcion Avenue, corner R. Jabson Street, Pasig, Metro Manila</p>
+  </header>
+
+  <form id="rsvpForm">
+    <h2>RSVP Now</h2>
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="number" id="guests" placeholder="Number of Guests" min="1" required>
+    <button type="submit">Confirm Attendance</button>
+  </form>
+
+  <div class="attendance">
+    <h2>Real-time Attendance</h2>
+    <ul id="attendanceList"></ul>
+  </div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
